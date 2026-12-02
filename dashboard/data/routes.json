@@ -1,0 +1,101 @@
+{
+  "id": "tn-ka-highway-01",
+  "name": "Chennai (Tamil Nadu) → Bangalore",
+  "corridorCode": "NH-48 / NH-44",
+  "distanceKm": 346.0,
+  "viewBox": "0 0 1200 680",
+  "svgPath": "M 115 118 C 340 90, 650 145, 920 118 C 1095 118, 1095 340, 920 340 C 680 340, 500 315, 260 340 C 85 340, 85 562, 260 562 C 520 585, 810 535, 1065 562",
+  "busSpecs": {
+    "model": "VoltCoach X-700",
+    "fleetId": "BUS-408",
+    "maxSpeedKmh": 84,
+    "capacity": 48,
+    "fuelTankLiters": 100,
+    "baseFuelBurnPerUnit": 0.24
+  },
+  "stops": [
+    {
+      "id": "start",
+      "label": "Starting",
+      "code": "TN-01",
+      "type": "start",
+      "progress": 0.0,
+      "fallbackX": 115,
+      "fallbackY": 118,
+      "waitingPassengers": 6,
+      "bonusPoints": 100,
+      "description": "Chennai, Tamil Nadu"
+    },
+    {
+      "id": "stop-1",
+      "label": "Vellore",
+      "code": "STN-02",
+      "type": "stop",
+      "progress": 0.26,
+      "fallbackX": 815,
+      "fallbackY": 124,
+      "waitingPassengers": 12,
+      "bonusPoints": 180,
+      "description": "Vellore Bypass Junction"
+    },
+    {
+      "id": "stop-2",
+      "label": "Krishnagiri",
+      "code": "STN-03",
+      "type": "stop",
+      "progress": 0.54,
+      "fallbackX": 595,
+      "fallbackY": 328,
+      "waitingPassengers": 15,
+      "bonusPoints": 220,
+      "description": "Krishnagiri Hills Switchback"
+    },
+    {
+      "id": "stop-3",
+      "label": "Hosur",
+      "code": "STN-04",
+      "type": "stop",
+      "progress": 0.80,
+      "fallbackX": 395,
+      "fallbackY": 566,
+      "waitingPassengers": 11,
+      "bonusPoints": 200,
+      "description": "Hosur State Border"
+    },
+    {
+      "id": "end",
+      "label": "End",
+      "code": "KA-01",
+      "type": "end",
+      "progress": 1.0,
+      "fallbackX": 1065,
+      "fallbackY": 562,
+      "waitingPassengers": 0,
+      "bonusPoints": 350,
+      "description": "Bangalore, Karnataka"
+    }
+  ],
+  "scenery": [
+    { "id": "tree-1", "kind": "tree", "x": 220, "y": 54, "scale": 1.0 },
+    { "id": "tree-2", "kind": "tree", "x": 258, "y": 64, "scale": 0.82 },
+    { "id": "tree-3", "kind": "tree", "x": 540, "y": 210, "scale": 1.08 },
+    { "id": "tree-4", "kind": "tree", "x": 584, "y": 226, "scale": 0.86 },
+    { "id": "tree-5", "kind": "tree", "x": 810, "y": 232, "scale": 0.96 },
+    { "id": "tree-6", "kind": "tree", "x": 385, "y": 442, "scale": 1.05 },
+    { "id": "tree-7", "kind": "tree", "x": 425, "y": 456, "scale": 0.8 },
+    { "id": "tree-8", "kind": "tree", "x": 745, "y": 450, "scale": 1.0 },
+    { "id": "tree-9", "kind": "tree", "x": 965, "y": 468, "scale": 0.9 },
+    { "id": "tree-10", "kind": "tree", "x": 165, "y": 628, "scale": 0.95 },
+    { "id": "light-1", "kind": "streetlight", "x": 345, "y": 82, "scale": 1.0 },
+    { "id": "light-2", "kind": "streetlight", "x": 680, "y": 96, "scale": 1.0 },
+    { "id": "light-3", "kind": "streetlight", "x": 1085, "y": 215, "scale": 1.0 },
+    { "id": "light-4", "kind": "streetlight", "x": 740, "y": 295, "scale": 1.0 },
+    { "id": "light-5", "kind": "streetlight", "x": 370, "y": 296, "scale": 1.0 },
+    { "id": "light-6", "kind": "streetlight", "x": 110, "y": 445, "scale": 1.0 },
+    { "id": "light-7", "kind": "streetlight", "x": 575, "y": 612, "scale": 1.0 },
+    { "id": "light-8", "kind": "streetlight", "x": 880, "y": 608, "scale": 1.0 },
+    { "id": "tower-1", "kind": "tower", "x": 395, "y": 220, "scale": 1.0 },
+    { "id": "tower-2", "kind": "tower", "x": 875, "y": 440, "scale": 1.0 },
+    { "id": "radar-1", "kind": "radar", "x": 1110, "y": 85, "scale": 1.0 }
+  ]
+}

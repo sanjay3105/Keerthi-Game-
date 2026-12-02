@@ -1,0 +1,57 @@
+[
+  {
+    "id": "trip-1796221791932-q5le1",
+    "driverName": "Cmdr. Keerthiga",
+    "routeName": "Apex Ridge Express",
+    "elapsedSeconds": 22.6,
+    "fuelEfficiency": 73,
+    "passengersPickedUp": 44,
+    "stopsCompleted": 3,
+    "score": 2206,
+    "createdAt": "2026-12-02T14:29:51.932Z"
+  },
+  {
+    "id": "trip-1796221343559-rjewf",
+    "driverName": "Cmdr. Keerthiga",
+    "routeName": "Apex Ridge Express",
+    "elapsedSeconds": 26,
+    "fuelEfficiency": 74,
+    "passengersPickedUp": 44,
+    "stopsCompleted": 3,
+    "score": 2176,
+    "createdAt": "2026-12-02T14:22:23.560Z"
+  },
+  {
+    "id": "trip-seed-1",
+    "driverName": "Capt. Aria Vance",
+    "routeName": "Apex Ridge Express",
+    "elapsedSeconds": 28.4,
+    "fuelEfficiency": 88,
+    "passengersPickedUp": 44,
+    "stopsCompleted": 3,
+    "score": 1640,
+    "createdAt": "2026-12-01T14:20:00.000Z"
+  },
+  {
+    "id": "trip-seed-2",
+    "driverName": "Pilot Leo Mercer",
+    "routeName": "Apex Ridge Express",
+    "elapsedSeconds": 33.1,
+    "fuelEfficiency": 92,
+    "passengersPickedUp": 44,
+    "stopsCompleted": 3,
+    "score": 1590,
+    "createdAt": "2026-12-01T18:45:00.000Z"
+  },
+  {
+    "id": "trip-seed-3",
+    "driverName": "Commander Kira Sato",
+    "routeName": "Apex Ridge Express",
+    "elapsedSeconds": 36.8,
+    "fuelEfficiency": 81,
+    "passengersPickedUp": 33,
+    "stopsCompleted": 2,
+    "score": 1275,
+    "createdAt": "2026-12-02T09:10:00.000Z"
+  }
+]
